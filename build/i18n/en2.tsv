@@ -1,0 +1,227 @@
+1186	"The work folder's drive ($fs) doesn't support mounting images; $fb will be used for mounting"
+1189	" failed (exit code $code). Details in the log."
+1190	"Couldn't mount the ISO or assign a drive letter: $path"
+1196	'No sources folder: this is not a Windows setup ISO.'
+1197	'install.wim / install.esd / install.swm not found in the sources folder.'
+1199	'Not a valid WIM/ESD header.'
+1200	'Couldn''t read the XML information in the WIM.'
+1216	"$name · starting"
+1217	"{0} · {1:N1} MB downloaded"
+1218	"  Cached: $([IO.Path]::GetFileName($dest))"
+1219	"  Downloading: $url"
+1220	"  Server busy (HTTP $code), retrying in $wait s ($try/4)"
+1233	'Intel RST RAID (older generations)'
+1247	'Windows 7 USB 3 · Intel 8/9/100/200 series (5.0.4.43v2)'
+1294	"  Automatic updates are not supported for build $($g.Build) ($($g.Family))"
+1295	"  $($CUTitles[$g.Build]) $($g.Arch): no cumulative update found in the last 6 months"
+1297	"  Signature could not be verified: $([IO.Path]::GetFileName($file))"
+1299	"  Ready: $(@($sorted).Count) files"
+1300	"  Cumulative update could not be downloaded: $($_.Exception.Message)"
+1301	"  Signature could not be verified, not used: $([IO.Path]::GetFileName($file))"
+1310	"  .NET: no update found for build $($g.Build) $($g.Arch)"
+1311	"  .NET update could not be downloaded: $($_.Exception.Message)"
+1313	"  $($g.Family) $archTok · $kb not found in the catalog"
+1316	"  $kb could not be downloaded: $($_.Exception.Message)"
+1317	"  $($g.Label): no catalog mapping for this build (supported: 19045, 22621, 22631, 26100, 26200, 26300, 28000)"
+1322	'Cumulative (preview)'
+1323	'Cumulative update'
+1326	'.NET (preview)'
+1329	'Servicing stack'
+1330	'Final update chain'
+1331	"  $($g.Label) · $kb not found in the catalog"
+1332	"  $($g.Label): no catalog list for this system"
+1336	"UUP dump rejected the request (HTTP $code): the language code may not exist for this build or the site is busy"
+1337	"UUP dump API did not respond: $($_.Exception.Message)"
+1338	"  UUP dump did not respond, retrying in 10 s ($try/2)"
+1340	'  Language pack download: no Windows 10/11 image selected'
+1341	"  UUP: no entry found for build $($g.Build) $($g.Arch)"
+1344	"  $lg is not available for this build (UUP dump: $($r.response.error))"
+1346	"  $lg language pack not found for this build"
+1350	"  Non-Microsoft address rejected: $(([uri]$v.url).Host)"
+1351	"  Could not be verified, not used: $($fp.Name) ($(if (-not $okHash) { 'SHA-1' } else { 'signature' }))"
+1352	"  Ready: $lg · $nOk files (SHA-1 + Microsoft signature valid)"
+1354	"  $lg could not be downloaded: $($_.Exception.Message)"
+1355	"  Language packs could not be downloaded ($($g.Build) $($g.Arch)): $($_.Exception.Message)"
+1361	"The catalog came from an unexpected address: $final"
+1362	"Couldn't open the $($s.Name) catalog."
+1364	"  $($s.Name): $n download options"
+1374	"Couldn't get the UUP dump file list: $($_.Exception.Message)"
+1375	"  UUP dump did not respond, retrying in 15 s ($try/3)"
+1376	"UUP dump: $($matches[1]) (this set may have been removed from the Windows Update servers)"
+1377	"  Resuming: {0:N2} GB"
+1378	"Download incomplete ($done / $expected bytes)."
+1380	"Download failed: $($_.Exception.Message)"
+1381	"  Connection lost ($($_.Exception.Message)); resuming in 10 s ($try/5)"
+1389	'The Defender package doesn''t contain the expected files.'
+1390	"Microsoft signature could not be verified: $([IO.Path]::GetFileName($f))"
+1391	'  Defender package ready (Microsoft signatures valid)'
+1420	"  $($def.Name): not available for $arch, skipped"
+1421	"Searching for $($def.Name)…"
+1422	"SHA-256 mismatch (expected $($def.Sha256), got $h); file not used."
+1423	'  SHA-256 verified: the manufacturer''s original file'
+1424	"  Folder not found: $sub"
+1425	"  Signature could not be verified, not used: $bad"
+1426	"  Ready (signatures valid): $($sub -replace '\{arch\}', $a2)"
+1428	"  $($it.Query): not found in the catalog"
+1429	"  $(if ($top -ne [version]'0.0') { "Version: $top" } else { $pick[0].Title }) · $($pick.Count) packages · $([math]::Round(($pick | Measure-Object Size -Sum).Sum / 1MB, 1)) MB"
+1432	"  Ready: $(@(Get-ChildItem -LiteralPath $out -Filter *.inf -Recurse).Count) .inf · $([IO.Path]::GetFileName($out))"
+1433	"  Ready: $($cab.Name)"
+1434	"  $($def.Name) could not be downloaded: $($_.Exception.Message)"
+1435	'Downloading the Windows ADK installer (Microsoft)'
+1437	'The downloaded adksetup.exe doesn''t carry a valid Microsoft signature; not installed.'
+1438	'adksetup.exe Microsoft signature verified'
+1439	'Installing Deployment Tools (downloads from the internet, may take a few minutes)'
+1440	'Silent install: Deployment Tools only (oscdimg, DISM tools)'
+1442	"ADK installation failed (exit code $c). Log: %TEMP%\adk\"
+1444	'Setup finished but oscdimg.exe was not found.'
+1445	"✔ Windows ADK installed: $osc"
+1446	"Scanning ISO: $iso"
+1447	"  Couldn't read the WIM header ($($_.Exception.Message)), trying with DISM"
+1449	"  [$($d.Index)] $($d.Name): not a Windows image, skipped"
+1450	"  $n editions found ($([IO.Path]::GetFileName($img)))"
+1451	"  Error: $($_.Exception.Message)"
+1452	'Downloading drivers, updates and language packs'
+1453	"Downloading language packs (UUP dump → Microsoft servers): $($a.Uup.Langs -join ', ')"
+1454	'Searching for the final Windows 7 / 8.1 updates…'
+1455	'Searching for the latest cumulative updates…'
+1456	'Searching for .NET Framework cumulative updates…'
+1457	"Downloading updates selected from the list: $(@($a.CatUpdates).Count)"
+1459	"  $($cu.Kb) could not be downloaded: $($_.Exception.Message)"
+1460	'Downloading the Microsoft Defender image update…'
+1461	"  The Defender package could not be used: $($_.Exception.Message)"
+1462	'  Defender update: no Windows 10/11 image selected, skipped'
+1468	"  Couldn't load hive: $k"
+1473	"  Couldn't write registry value: $key \ $name"
+1477	"  Enabled: $($f.L)"
+1478	"  Couldn't enable: $($f.L) (may not exist in this edition, code $c)"
+1481	"  Can't upgrade to $($e.TargetEdition) (possible targets: $(if ($targets) { $targets -join ', ' } else { 'none' }))"
+1483	"  Edition upgraded: $($e.TargetEdition) (remember to adjust its name in the AIO too)"
+1484	"  Couldn't upgrade the edition (code $c)"
+1486	'  Product key written to the image'
+1487	"  Couldn't write the product key (it may not belong to this edition, code $c)"
+1488	"  Language features source: $($script:FodFiles.Count) files"
+1490	"  Not found: $want"
+1492	"  Language feature added: $f · $lg"
+1493	"  Couldn't add language feature (build may not match): $f · $lg"
+1495	"  Interface language pack (LXP) not found: $lg"
+1500	"  Interface language pack added: $lg"
+1501	"  Couldn't add interface language pack: $lg (code $c)"
+1504	"  Turned off: $($f.L)"
+1505	"  Couldn't turn off / not present: $($f.L)"
+1510	"  Component removed: $($cp.Name)"
+1511	"  Couldn't remove component: $($cp.Name)"
+1514	"  Couldn't remove app: $short"
+1515	"  $nRem preinstalled apps removed"
+1516	"  Copied: $([IO.Path]::GetFileName($cp.Path)) → $($cp.Dest)"
+1517	"  Couldn't copy: $($cp.Path)"
+1521	'  Default app associations imported'
+1522	"  Couldn't import app associations (code $c)"
+1525	'  Start / taskbar layout (xml) added'
+1527	'  Windows 11 Start layout (json) added'
+1538	"  $($tw.Count) tweaks applied"
+1539	"  $ns services disabled"
+1540	"  Personalization settings written ($($persOps.Count) values)"
+1542	"  Service startup types: $no / $($svcOver.Count) applied (the others don't exist in this edition)"
+1543	"  $([IO.Path]::GetFileName($rf.Path)): $($cv.Dropped.Count) unsupported keys skipped (e.g. $($cv.Dropped[0]))"
+1547	"  .reg applied: $([IO.Path]::GetFileName($rf.Path)) ($($cv.Kept) keys)"
+1548	"  Couldn't apply .reg: $([IO.Path]::GetFileName($rf.Path)) (code $c)"
+1550	'  WinRE removed'
+1551	'  Cleaning up the component store (may take long)'
+1553	"  Cleanup could not be completed (code $c), continuing"
+1559	"  Couldn't create lang.ini (code $c); this image's languages were not added to the setup list"
+1562	"  Languages selectable during setup: $(if ($avail) { @($avail.Keys) -join ', ' } else { '?' })"
+1569	"  Some drivers couldn't be added (they may not suit this edition), continuing. Code: $c"
+1570	"  Drivers added: $($d.Path)"
+1571	'Preparing the work folder'
+1572	'Cleaning up a mounted image left from a previous run'
+1574	"Free space: {0:N1} GB · estimated need: ~{1:N1} GB"
+1575	'Warning: free space may be insufficient.'
+1576	'Copying setup files from the base ISO'
+1578	"File copy failed (robocopy code $rc)."
+1579	'Copying the setup environments of additional setup languages'
+1581	"boot.wim not found: $($x.IsoPath)"
+1584	"Exporting image ($n/$count): $($e.Name)"
+1587	"Editing image [$($s.Index)/$count]: $($s.E.Name)"
+1589	"  Update added: $([IO.Path]::GetFileName($pk.Path))"
+1590	"  Couldn't add update (code $c): $([IO.Path]::GetFileName($pk.Path))"
+1592	'  Extracting the .esd package to a folder and retrying'
+1595	"  Package added: $([IO.Path]::GetFileName($l.Path))"
+1596	"  Couldn't add package (build/architecture may not match): $([IO.Path]::GetFileName($l.Path))"
+1598	"  Default language: $($a.DefaultLang)"
+1599	'  Couldn''t set the default language'
+1600	'  Note: on Windows 10/11 it is recommended to re-apply the latest cumulative update after adding a language pack.'
+1601	'Applying the Microsoft Defender update to the images'
+1604	"Image $di / $count"
+1606	"  [$di] Defender updated"
+1607	"  [$di] Couldn't apply the Defender update (code $c); image left as is"
+1608	'Rebuilding install.wim (reclaiming freed space)'
+1609	"Image $i / $count"
+1611	'Editing setup environments (boot.wim)'
+1613	'  lang.ini copied to the setup environment (language choice during setup)'
+1616	'  Windows 11 hardware check bypass keys added'
+1619	"  Answer file added$(if ($p.UaLang) { ' · language: ' + $p.B.Lang })$(if ($a.Unattend) { ' · unattended settings' })"
+1621	'Creating the boot language menu (BCD)'
+1624	'No BCD file found in the setup environment; can''t create the language menu.'
+1626	"  $(if ($isEfi) { 'UEFI' } else { 'BIOS' }) menu: $($st.Substring($media.Length))"
+1629	'bcdedit didn''t return a new entry ID.'
+1636	"  Menu: $($a.BaseTitle) + $($extras.Count) more languages (30 s timeout)"
+1637	'Compressing to ESD format (may take long)'
+1638	"Compressing image $i / $count"
+1640	'Finishing the setup environment'
+1641	"install.wim size: {0:N2} GB"
+1643	'install.wim was split into install*.swm parts'
+1644	'install.wim is larger than 4 GB: use Rufus to write it to a FAT32 USB drive or enable the split option.'
+1647	"  $f removed"
+1652	'  Existing SetupComplete.cmd replaced'
+1653	"  After setup: $($postFiles.Copy.Count) files$(if ($postFiles.Wifi) { ' · Wi-Fi profile' })$(if ($postFiles.FirstLogon) { ' · first sign-in script' }) · SetupComplete.cmd ready"
+1654	'Creating the ISO file'
+1656	'  etfsboot.com taken from the tools folder'
+1659	'  efisys.bin taken from the tools folder (UEFI boot)'
+1661	'No UEFI boot file (efisys.bin): the ISO boots only in BIOS/Legacy mode.'
+1662	'Boot file not found: the ISO will not be bootable.'
+1664	"✔ ISO ready: {0}  ({1:N2} GB)"
+1665	"✔ Setup folder ready: $media"
+1666	'Discarding the mounted image'
+1667	'Cleaning up temporary files'
+1670	'Reading the service list'
+1673	'Image is ESD/SWM: exporting to a temporary WIM (a few minutes)'
+1680	"✔ $(@($Sync.Result).Count) services read"
+1681	'Exporting this computer''s drivers'
+1683	"✔ $n drivers exported: $dest"
+1684	'Getting the Microsoft download catalog'
+1685	'Getting the Microsoft Media Creation Tool catalog (download.microsoft.com)'
+1686	"Downloading: {0} · {1:N2} GB (Microsoft server)"
+1687	"Non-Microsoft download address rejected: $($u.Host)"
+1688	'  Cached: downloaded earlier'
+1689	'Verifying SHA-1'
+1690	"SHA-1 mismatch (expected $($e.Sha1), got $h). File deleted; try again."
+1691	'  SHA-1 matches the value in the Microsoft catalog'
+1692	'Preparing setup files and the setup environment (boot.wim)'
+1693	"Unexpected ESD structure ($cnt images)."
+1697	"Exporting editions to install.wim ($($cnt - 3) editions)"
+1702	"✔ ISO ready: {0} ({1:N2} GB)"
+1703	'Getting the update list (Microsoft Update Catalog)'
+1704	'Getting the UUP dump list'
+1705	'Preparing the UUP dump converter'
+1710	'The UUP dump package doesn''t contain the expected files.'
+1711	"Unexpected entry in the converter list: $($c.Url)"
+1712	"SHA-256 mismatch: $($c.Out). File deleted."
+1713	"  Verified (SHA-256): $($c.Out)"
+1715	'The converter archive is not in the list.'
+1716	'Couldn''t extract the converter archive.'
+1717	'convert-UUP.cmd not found.'
+1718	'Downloading Windows files from Microsoft servers'
+1720	'The UUP dump file list came back empty.'
+1722	'  Couldn''t get file sizes; progress will be shown per file'
+1723	"  {0} files{1}"
+1724	"Non-Microsoft address rejected: $($u.Host)"
+1725	"Invalid entry in the file list: $($it.Out)"
+1728	"  The download address has expired ($($_.Exception.Message -replace 'HTTP_EXPIRED ', 'HTTP ')); getting new addresses from UUP dump"
+1729	"File is no longer in the UUP dump list: $($it.Out)"
+1730	"Non-Microsoft address rejected: $(([uri]$it.Url).Host)"
+1731	"SHA-1 differs in the new list: $($it.Out)"
+1732	"SHA-1 mismatch: $($it.Out). File deleted; try again (downloaded files are kept)."
+1733	"  $($list.Count) files downloaded and verified with SHA-1"
+1734	"Converting to ISO (UUP dump converter · takes long)"
+1735	"The converter didn't produce an ISO (exit code $c). Details in the log; downloaded files are kept, you can try again."
+1736	'Saving the ISO'

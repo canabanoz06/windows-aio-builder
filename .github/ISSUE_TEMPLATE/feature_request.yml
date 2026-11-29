@@ -1,0 +1,15 @@
+name: 💡 Feature request / Öneri
+description: An idea to make the app better / Programı daha iyi yapacak bir fikir
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Fikrin
+      description: What would you like the app to do? / Programın ne yapmasını istersin?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful? / Neden faydalı olur?

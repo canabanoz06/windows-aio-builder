@@ -1,0 +1,34 @@
+<sys:String>Tümü</sys:String>	<sys:String>All</sys:String>
+<sys:String>Değiştirme</sys:String>	<sys:String>Don't change</sys:String>
+<sys:String>Otomatik</sys:String>	<sys:String>Automatic</sys:String>
+<sys:String>Otomatik (gecikmeli)</sys:String>	<sys:String>Automatic (delayed)</sys:String>
+<sys:String>El ile</sys:String>	<sys:String>Manual</sys:String>
+<sys:String>Devre dışı</sys:String>	<sys:String>Disabled</sys:String>
+<sys:String>Kurulum sonu (SİSTEM)</sys:String>	<sys:String>End of setup (SYSTEM)</sys:String>
+<sys:String>İlk oturum (kullanıcı)</sys:String>	<sys:String>First sign-in (user)</sys:String>
+string _prof = "(Geçerli seçimler)";	string _prof = "(Current choices)";
+string _n = "Değiştirme";	string _n = "Don't change";
+string _t = "Tümü"; string _a = "Tümü"; string _w = "Kurulum sonu (SİSTEM)";	string _t = "All"; string _a = "All"; string _w = "End of setup (SYSTEM)";
+Content="Ayarlar"	Content="Settings"
+Header="BOYUT"	Header="SIZE"
+Header="PAKET"	Header="PACKAGE"
+Text="Ara:"	Text="Search:"
+Text="Destek telefonu"	Text="Support phone"
+Header="GRUP"	Header="GROUP"
+Text="Parola"	Text="Password"
+Header="NE ZAMAN"	Header="WHEN"
+'Faks ve Tarama'	'Fax and Scan'
+T = 'Ayarlar';	T = 'Settings';
+'Kullanici' + (	'User' + (
+Text="Dil / Language"	Text="Language"
+<TextBlock Text="Tema" VerticalAlignment	<TextBlock Text="Theme" VerticalAlignment
+Header="PAROLA"	Header="PASSWORD"
+Text="Hakkında"	Text="About"
+Text="Geliştiren: Can Abanoz"	Text="Developed by Can Abanoz"
+Text="Ücretsiz ve açık kaynak (MIT lisansı). Bir hata bulduysan, bir fikrin varsa ya da program işine yaradıysa GitHub'da yazman beni çok sevindirir."	Text="Free and open source (MIT license). Found a bug, have an idea, or did the program help you? I'd love to hear from you on GitHub."
+Content="GitHub sayfası  ↗"	Content="GitHub page  ↗"
+Content="Geri bildirim / hata bildir  ↗"	Content="Feedback / report a bug  ↗"
+Text="Teşekkürler"	Text="Thanks"
+Text="UUP dump ekibine çok teşekkürler! Windows 11 build listeleri, dil paketi dosya listeleri ve UUP'den ISO dönüştürme paketi uupdump.net sayesinde mümkün. Lütfen projelerini destekleyin."	Text="Huge thanks to the UUP dump team! Windows 11 build lists, language pack file lists and the UUP-to-ISO conversion package are possible thanks to uupdump.net. Please support their project."
+Text="Ayrıca: abbodi1406 (uup-converter-wimlib), wimlib, 7-Zip ve Microsoft (Update Catalog, Windows ADK, Medya Oluşturma Aracı kataloğu)."	Text="Also: abbodi1406 (uup-converter-wimlib), wimlib, 7-Zip and Microsoft (Update Catalog, Windows ADK, Media Creation Tool catalog)."
+Content="☕  Bana bir kahve ısmarla  ↗"	Content="☕  Buy me a coffee  ↗"

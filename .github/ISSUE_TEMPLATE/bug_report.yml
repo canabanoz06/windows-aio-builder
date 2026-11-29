@@ -1,0 +1,36 @@
+name: 🐞 Bug report / Hata bildirimi
+description: Something didn't work as expected / Bir şey beklendiği gibi çalışmadı
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! / Zaman ayırdığın için teşekkürler!
+        Tip: the **Save log** button on the Build page creates a log file you can attach here.
+        İpucu: Oluştur sayfasındaki **Günlüğü kaydet** düğmesiyle günlüğü kaydedip buraya ekleyebilirsin.
+  - type: input
+    id: version
+    attributes:
+      label: App version / Program sürümü
+      description: Shown at the bottom left of the window / Pencerenin sol altında yazar
+      placeholder: "1.5.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Your Windows / Kullandığın Windows
+      placeholder: "Windows 11 24H2 x64"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Ne oldu?
+      description: Steps, which page, which ISOs / Adımlar, hangi sayfa, hangi ISO'lar
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log / Günlük
+      description: Paste the last lines of the log or attach the saved log file / Günlüğün son satırlarını yapıştır ya da kaydedilen dosyayı ekle
+      render: text

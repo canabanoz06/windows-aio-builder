@@ -1,0 +1,7 @@
+dist/
+build/obj/
+tools/
+*.iso
+*.wim
+*.esd
+*.log

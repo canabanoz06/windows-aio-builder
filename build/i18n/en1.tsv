@@ -1,0 +1,653 @@
+5	Text="Windows 7 → 11 merger"
+6	Text="WORKFLOW"
+7	Content="Source ISOs"
+8	Content="Edition Settings"
+9	Content="Drivers"
+10	Content="Languages"
+11	Content="Updates"
+12	Content="Components"
+13	Content="Tweaks"
+14	Content="Personalization"
+15	Content="Unattended Setup"
+16	Content="Downloads"
+17	Content="Build"
+18	Text="STEP 01 / 12"
+19	Text="Source ISOs"
+20	Text="Add the Windows ISO files you want to merge (drag and drop works too). The editions in each ISO are listed; tick the ones to include in the AIO and adjust their order and names."
+21	Content="+  Add ISO"
+22	Content="Remove Selected ISO"
+23	Content="Select All"
+24	Content="None"
+25	Content="▲  Up"
+26	Content="▼  Down"
+27	Header="EDITION"
+28	Header="NAME IN AIO  (double-click to edit)"
+29	Header="ARCH"
+30	Header="LANG"
+32	Header="SOURCE ISO"
+33	Text="No ISO added yet"
+34	Text="Use the “Add ISO” button or drag .iso files onto the window."
+35	Text="For each selected edition you can set its own settings profile, an edition upgrade (DISM /Set-Edition) and a product key. A profile covers the choices on the Components and Tweaks pages; editions set to '(No customization)' get no components, tweaks or personalization (drivers, updates and languages are still added)."
+36	Header="NAME IN AIO"
+37	Header="SETTINGS PROFILE"
+38	Header="UPGRADE EDITION"
+39	Header="PRODUCT KEY"
+40	Text="No edition selected. Select editions on the Source ISOs page first."
+41	Text="Settings profiles"
+42	Text="Make your choices on the Components and Tweaks pages, then save them here as a profile. Profiles are assigned to editions in the list above. After loading and changing a profile you can save it again under the same name."
+43	Content="Save current choices as profile"
+44	Content="Load into choices"
+45	Content="Delete"
+46	Text="Add driver folders containing .inf files (subfolders are scanned too). For each folder choose which Windows version and architecture it is added to. If you install Windows 7 on new hardware, USB 3.x and NVMe drivers are practically required."
+47	Content="+  Add Driver Folder"
+48	Content="Remove Selected"
+49	Content="⤓  Add this computer's drivers"
+50	Header="FOLDER"
+52	Header="TARGET VERSION"
+53	Text="No drivers added (optional)"
+54	Text="Add a folder or drag folders onto the window."
+55	Text="Automatic storage drivers"
+57	Text="The latest version is downloaded while building and its Microsoft signature is verified; it is added to both the setup environment and the installed system."
+58	Content="Intel RST / VMD · NVMe RAID (11th gen and later) · Win 10/11"
+59	Content="Intel RST RAID (older, 6th–10th gen) · Win 10/11"
+61	Content="Windows 7 NVMe · KB3020369 + KB3125574 (~490 MB, once)"
+62	Content="Windows 7 USB 3 · Intel 8/9/100/200 series (archived copy, signature checked)"
+63	Content="Windows 7 USB 3 · Fresco Logic (add-in USB 3 cards)"
+64	Text="Manually added drivers"
+65	Content="Add to installed system (install.wim)"
+66	Content="Also add to setup environment (boot.wim)"
+67	Content="Also add unsigned drivers (/ForceUnsigned)"
+68	Text="Windows 7 NVMe: KB2990941 is no longer in the catalog; the KB3125574 convenience rollup, which contains a newer version of the same driver, is used instead (requires SP1). To install Windows 7 on NVMe the base ISO must be Windows 10."
+69	Text="Language Pack Installation"
+70	Text="Download from the internet"
+72	Content="Languages:"
+73	Text="For Windows 10 22H2 and Windows 11; separate with commas (e.g. tr-tr, de-de, en-gb). The pack matching the build of the selected editions and the language features ticked below are downloaded from Microsoft servers; SHA-1 and signatures are verified."
+74	Text="Or a local source (ISO / folder)"
+75	Content="Folder"
+77	Text="'Languages and Optional Features' ISO (same build as the image). The interface language pack (LXP) can only be added from here."
+78	Text="Language features to add"
+79	Content="Basic (spell checking)"
+80	Content="Handwriting"
+81	Content="Speech recognition"
+82	Content="Text-to-speech"
+83	Content="Interface language pack (LXP · local source only)"
+84	Content="Make added languages selectable during setup: they are added to the &quot;Language to install&quot; list on the first screen (lang.ini, also in the setup environment)"
+85	Content="Set as default language and region:"
+86	Text="In images with added language packs, the interface, region, keyboard and time zone are set to this language (DISM /Set-AllIntl)."
+87	Content="+  Add Setup Language"
+88	Content="Remove"
+89	Text="Setup Languages  ·  boot menu"
+90	Text="For each setup language, the setup environment of a Windows ISO in that language is added. A language menu appears when the computer boots; the chosen language is used from the first setup screen to the end. Add the ISO on the Source ISOs page first (you don't have to select its editions)."
+91	Header="NAME IN MENU  (editable)"
+92	Header="SETUP ENVIRONMENT"
+93	Text="No additional setup language: setup opens only in the base ISO's language."
+94	Content="Use the language chosen in the menu in the installed Windows too (welcome screen, region, keyboard, interface)"
+95	Content="+  Add Language Pack (.cab)"
+96	Text="System Language Packs  ·  for the installed Windows"
+97	Text="Windows 7/8/8.1: lp.cab · Windows 10/11: Microsoft-Windows-Client-Language-Pack_x64_xx-xx.cab. The pack must match the image's build and architecture; mismatches are skipped."
+98	Text="No language packs added (optional)"
+99	Text="Add .cab files or drag them onto the window."
+100	Content="List updates"
+101	Content="Clear selection"
+102	Text="Updates matching the source ISOs"
+103	Text="Lists the cumulative updates in the Microsoft Update Catalog for the build and architecture of the selected editions (recent months, previews included), .NET updates, servicing stack and the final Windows 7 / 8.1 updates. The ones you tick are downloaded while building, their Microsoft signature is verified and they are added only to matching images."
+104	Header="SYSTEM"
+105	Header="TYPE"
+106	Header="DATE"
+107	Header="TITLE"
+108	Text="List is empty: select editions on Source ISOs, then press “List updates”."
+109	Text="Automatic cumulative update"
+110	Content="Download and add the latest cumulative update (LCU): Windows 10 22H2 and Windows 11 (22H2 → 26H2)"
+111	Text="The matching update is found for each image's build and architecture; the intermediate (checkpoint) updates needed for Windows 11 24H2+ are downloaded too. Size can be 1–5 GB; files are kept in a cache. Microsoft signatures are verified."
+112	Content=".NET Framework cumulative update: Windows 10 22H2 and Windows 11 (covers 3.5 too)"
+113	Content="Final Windows 7 and 8.1 updates (Win 7: 2020-01 rollup + SHA-2 + servicing stack · Win 8.1: 2023-01 rollup + servicing stack)"
+114	Content="Microsoft Defender update (platform, engine, virus definitions) · Windows 10 / 11 · ~250 MB"
+115	Text="The Defender package is applied with Microsoft's official image update tool (DefenderUpdateWinImage.ps1), so the installed system is protected with current definitions from the first boot."
+116	Content="+  Add Update (.msu/.cab)"
+117	Text="Manually added updates"
+118	Text="Added in list order (servicing stack first, then the cumulative update). Packages that don't apply are skipped for that image."
+119	Header="FILE"
+120	Text="No manually added updates (optional)"
+121	Text="Add .msu / .cab files or drag them onto the window."
+122	Content="Select recommended"
+123	Content="Clear"
+124	Text="Remove preinstalled apps (Appx)"
+125	Text="Removed from Windows 8 / 8.1 / 10 / 11 images; not installed for new users. They can be reinstalled later from the Store."
+126	Text="Turn Windows features on"
+127	Text=".NET 3.5 is installed from the sources\sxs folder of the source ISO."
+128	Text="Turn Windows features off"
+129	Text="Skipped if the feature doesn't exist in that edition."
+130	Text="Remove optional components (Windows 10 / 11)"
+131	Text="Can be added back later from Settings → Optional features."
+132	Text="Image cleanup and size"
+133	Content="Clean up the component store (/StartComponentCleanup /ResetBase) · Win 8.1/10/11; updates can't be uninstalled afterwards"
+134	Content="Remove the recovery environment (WinRE) · ~500 MB smaller per image, no system recovery menu"
+135	Content="Rebuild install.wim after editing (reclaims freed space)"
+136	Text="System settings (registry)"
+137	Text="Written offline to the image's registry; applies to the installed system and all new users. A setting has no effect if it doesn't exist in that Windows version."
+138	Text="Disable services"
+139	Text="Skipped if the service doesn't exist in that edition. Can be re-enabled after setup from services.msc."
+140	Content="Read from first selected edition"
+141	Content="Read from this computer"
+142	Content="Reset changes"
+143	Text="All services · startup type"
+144	Text="Read the service list from an image (a few minutes, the image is mounted read-only) or from this computer, and change the startup type of the ones you want. The change applies to every edition that has the service."
+145	Header="SERVICE"
+146	Header="DISPLAY NAME"
+147	Header="CURRENT"
+148	Header="NEW"
+149	Text="Service list not read yet."
+150	Content="+  File"
+151	Content="+  Folder"
+152	Text="Copy files and folders into the image"
+153	Text="The target is the path on the installed system and must start with C:\ (e.g. C:\Users\Public\Desktop = everyone's desktop, C:\Tools). Files are embedded in the image."
+154	Header="SOURCE"
+155	Header="TARGET (on installed system, double-click)"
+156	Text="No files to copy."
+157	Content="+  Add .reg"
+158	Text="Apply registry files to the image (.reg)"
+159	Text="Written to the image's registry before setup. HKEY_LOCAL_MACHINE\SOFTWARE / SYSTEM, HKEY_CLASSES_ROOT and HKEY_CURRENT_USER (all new users) are supported; other keys are skipped."
+160	Text="No .reg files."
+161	Text="Default apps and Start layout"
+162	Text="Default app associations (.xml) · Windows 8 / 10 / 11"
+163	Content="Export from this computer"
+164	Content="Browse"
+165	Text="Start and taskbar layout (LayoutModification.xml) · Windows 10 Start + taskbar, Windows 11 taskbar"
+166	Text="Windows 11 Start pins (LayoutModification.json)"
+167	Text="Layouts apply only to new user accounts (default user profile)."
+168	Text="OEM information (System info page)"
+169	Text="Manufacturer"
+170	Text="Support website"
+171	Text="Support hours"
+172	Text="Logo (.bmp, 120×120 recommended)"
+173	Text="Wallpaper and lock screen"
+174	Text="Default desktop background (.jpg / .png / .bmp) · new users can change it"
+175	Text="Lock screen image (.jpg / .png) · Windows 10 / 11"
+176	Content="Create unattended answer file"
+177	Text="Embedded in the setup environment. Edition selection and disk partitioning are still asked during setup; the steps below are skipped automatically. If Windows 7 is also in the AIO, only settings compatible with Windows 7 are used."
+178	Text="Local user name (asked during setup if empty)"
+179	Text="Computer name (automatic if empty)"
+180	Text="Product key (optional; determines the edition if entered)"
+181	Text="Password (can be empty; stored as plain text in the answer file)"
+182	Text="Time zone"
+183	Content="Sign in automatically with this user on first boot (once)"
+184	Content="Skip the license agreement page"
+185	Content="Skip the welcome (OOBE) screens: privacy, Microsoft account, wireless network, OEM registration"
+186	Content="+  User"
+187	Text="Additional user accounts"
+188	Text="Created in addition to the user above while the answer file is enabled. Double-click cells to edit. Passwords are stored as plain text in the answer file and are not saved in presets."
+189	Header="USER NAME"
+190	Text="No additional users."
+191	Text="Wireless network (Wi-Fi) profile"
+192	Text="Added when setup finishes; connects automatically when the network is in range. The password is in the post-setup script and deleted after use."
+193	Text="Network name (SSID)"
+194	Text="Security"
+195	Content="WPA2-Personal (AES)"
+196	Content="WPA3-Personal (SAE)"
+197	Content="Open (no password)"
+198	Text="Domain / workgroup"
+199	Text="Applied while the answer file is enabled. Joining a domain works on Pro and higher editions; the domain controller must be reachable during setup."
+200	Text="Join"
+201	Content="Don't change"
+202	Content="Join a workgroup"
+203	Content="Join a domain"
+204	Text="Workgroup / domain name"
+205	Text="Domain user (allowed to join) · password"
+206	Text="OU (optional, e.g. OU=PC,DC=company,DC=local)"
+207	Content="+  Add File"
+208	Text="Run after setup"
+209	Text="Programs (.exe/.msi), scripts (.cmd/.bat/.ps1) or .reg files run in order. 'End of setup': before sign-in, as the SYSTEM account (SetupComplete.cmd). 'First sign-in': when the first administrator signs in, as that user (for HKCU settings and installers that need a user). For .exe files enter the silent install parameter (e.g. /S, /quiet). Note: Windows doesn't run SetupComplete.cmd on systems activated with an OEM product key."
+210	Header="PARAMETERS  (editable)"
+211	Text="No files to run after setup."
+212	Content="Delete the C:\AIOSetup folder when done"
+213	Content="Save preset"
+214	Content="Load preset"
+215	Text="Presets"
+216	Text="Save all choices (drivers, languages, updates, components, tweaks, unattended setup) to a .json file and restore them with one click. The ISO list and passwords are not saved."
+217	Text="Setup Environment"
+218	Text="Base ISO (the setup program and boot files are taken from this ISO)"
+219	Text="Recommended: a Windows 10 ISO. The Windows 10 setup program can install Windows 7, 8, 8.1, 10 and 11 images and doesn't apply the Windows 11 hardware checks. All selected images must have the same architecture as the base ISO (x64 or x86)."
+220	Text="Output"
+221	Text="Output ISO file"
+222	Text="Volume label"
+224	Text="Compression"
+225	Content="WIM · maximum (fast, compatible with every setup)"
+226	Content="ESD · recovery (smallest size, very slow)"
+227	Text="Work folder (temporary files, may need several tens of GB free)"
+228	Text="Options"
+229	Content="Remove ei.cfg and PID.txt (list all editions during setup)"
+230	Content="Skip Windows 11 hardware checks (TPM, Secure Boot, RAM, CPU): applied to Windows 11 setup environments"
+231	Content="Split install.wim if larger than 4 GB (.swm for FAT32 USB drives)"
+232	Content="Clean up temporary files when finished"
+233	Content="Gray"
+234	Content="Warm (cream)"
+235	Content="Apply and restart"
+236	Text="Tools"
+238	Content="Download ADK  ↗"
+239	Content="⤓  Download and install Windows ADK automatically"
+240	Text="Downloads from Microsoft, verifies the signature and silently installs only the Deployment Tools."
+241	Content="Don't create an ISO, only prepare the setup folder (for use with Rufus/Ventoy etc.)"
+242	Content="Get list"
+243	Content="⤓  Download, make ISO and add"
+244	Content="Cancel"
+245	Text="Download and add a Windows ISO"
+246	Text="Microsoft servers · SHA-1"
+247	Text="The full installation image from the Media Creation Tool's official catalog is downloaded, verified, converted to an ISO and added to the Source ISOs list. No extra program needed. Windows 7 / 8.1 can't be downloaded this way."
+248	Text="Edition"
+249	Text="Language"
+250	Text="Architecture"
+251	Text="Type"
+252	Content="Consumer (Home/Pro/Education)"
+253	Content="Business (Enterprise)"
+254	Text="Folder to save the ISO in"
+255	Content="Keep the downloaded .esd"
+256	Text="Press “Get list” to see the options."
+257	Content="Get build list"
+258	Content="⤓  Make ISO from UUP and add"
+260	Text="all builds · SHA-1"
+261	Text="All Windows 11 versions (21H2 → newest, Insider if you want), all languages and editions. Windows files are downloaded from Microsoft's Windows Update servers and each file's SHA-1 is verified. To merge the parts into an ISO, UUP dump's open-source converter (abbodi1406 · wimlib) is downloaded from uupdump.net, verified with SHA-256 and run."
+262	Content="Also show Insider builds"
+264	Text="Editions (native editions in UUP)"
+265	Text="Additional editions (derived from Pro · DISM)"
+272	Content="Integrate the build's updates into the ISO"
+273	Content="Add Store apps"
+274	Content="Enable .NET Framework 3.5"
+275	Content="Keep the downloaded UUP files"
+276	Text="Press “Get build list” to see the builds. The ISO is written to the save folder above."
+277	Text="⚠  Only download ISOs from official or trusted sources. Modified ISOs on third-party sites can contain malware. Microsoft has removed public downloads for Windows 7 / 8 / 8.1; get them with your valid license through Visual Studio Subscriptions or from your own archive."
+278	Text="WINDOWS DISK IMAGES"
+280	Text="Official"
+281	Content="Open download page  ↗"
+282	Text="In the “Download Windows 11 Disk Image (ISO)” section, choose the edition and language and download the x64 ISO."
+284	Text="Download the Media Creation Tool and choose “Create installation media for another PC → ISO file”. x64 and x86 are supported."
+286	Text="Public download closed"
+287	Content="Visual Studio Subscriptions  ↗"
+288	Text="Microsoft removed the public download when support ended. Use the subscription/licensing portal or your own original archive."
+290	Text="Use an original ISO that includes SP1. To install on new hardware, add a USB 3 / NVMe driver on the Drivers page."
+291	Text="Language Packs"
+292	Text="The program can download Windows 10 22H2 / 11 language packs itself (Languages → Download from the internet). Manually: the “Languages and Optional Features” ISO."
+293	Text="Community"
+294	Content="Open site  ↗"
+295	Text="Lists Windows Update files; files are downloaded from Microsoft servers. It can also build an ISO for every version and language."
+296	Text="TOOLS"
+298	Text="Required"
+299	Content="Open page  ↗"
+300	Text="oscdimg.exe is needed to create the ISO. Selecting only the “Deployment Tools” component during setup is enough."
+302	Text="Open source"
+303	Content="Open on GitHub  ↗"
+304	Text="A PowerShell script by the Rufus developer; gets direct ISO links from Microsoft servers."
+305	Text="For writing the finished AIO ISO to a bootable USB drive."
+306	Text="DRIVER SOURCES"
+307	Content="Open catalog  ↗"
+308	Text="Drivers and updates. For Windows 7 NVMe support, search for KB2990941 and KB3087873."
+310	Content="Download center  ↗"
+311	Text="Chipset, Rapid Storage (RST/VMD), network and graphics drivers."
+312	Content="Drivers  ↗"
+313	Text="Chipset, RAID/NVMe and Radeon graphics drivers."
+315	Text="GeForce / Quadro graphics drivers."
+316	Text="Summary"
+317	Content="▶   Build AIO"
+318	Text="Ready"
+319	Text="⤓  Download"
+320	Text="Waiting"
+321	Text="⚙  Install / processing"
+322	Text="Log"
+323	Content="Open output folder"
+324	Content="Save log"
+330	'This program requires administrator rights (it uses DISM).'
+343	'(Current choices)'
+344	'(No customization)'
+346	'Don''t change'
+362	'Bing News, Weather, Finance, Sports'
+371	'Solitaire, Candy Crush and ad games'
+378	'Office promo, OneNote, Sway'
+382	'Teams (personal) and Skype'
+386	'Clipchamp video editor'
+388	'Tips, Get Help, Feedback Hub'
+393	'Mixed Reality, 3D Viewer, Paint 3D'
+402	'Xbox apps and Game Bar'
+411	'Mail, Calendar, People, Outlook (new)'
+416	'Groove Music, Movies & TV'
+419	'Maps'
+421	'Phone Link'
+425	'Copilot app'
+429	'Microsoft Family, Quick Assist'
+432	'Sound Recorder, Alarms & Clock'
+435	'Microsoft Store (not recommended)'
+438	'.NET Framework 3.5 (includes 2.0 and 3.0)'
+440	'DirectPlay (for old games)'
+441	'Windows Subsystem for Linux (WSL)'
+443	'Virtual Machine Platform (for WSL 2)'
+445	'Hyper-V (Pro and higher)'
+447	'Windows Sandbox (Pro and higher)'
+449	'Telnet client'
+451	'SMB 1.0 (legacy, insecure file sharing)'
+458	'Windows Media Player (legacy)'
+460	'XPS services'
+462	'Work Folders client'
+464	'Windows Fax and Scan'
+469	'Math Recognizer'
+471	'Quick Assist (legacy)'
+473	'Steps Recorder'
+474	'Windows Hello Face'
+480	'XPS Viewer'
+486	'Paint (classic)'
+490	'Minimize telemetry (DiagTrack off)'
+495	'Turn off ads, suggested apps and automatic app installs'
+510	'Turn off Bing / web search in the Start menu'
+517	'Turn off Cortana'
+518	'Turn off Copilot and Recall'
+525	'Turn off Widgets / News and Interests'
+529	'Remove the Chat / Teams icon from the taskbar'
+533	'Turn off activity history'
+538	'Hide the Edge first-run screen'
+542	'Show file extensions'
+545	'Show hidden files'
+547	'Open File Explorer to "This PC"'
+549	'Windows 11: classic right-click menu'
+551	'Windows 11: align taskbar to the left'
+552	'Windows 11: reduce "Recommended" in Start'
+554	'Windows 11: allow setup without internet and local account (BypassNRO)'
+556	'Windows 11: allow upgrades on unsupported hardware'
+559	'Turn off automatic device encryption (BitLocker)'
+563	'Prevent OneDrive from installing automatically for new users'
+566	'Turn off fast startup'
+570	'Turn off hibernation (no hiberfil.sys)'
+572	'NumLock on at startup'
+574	'Prevent automatic restart after updates while users are signed in'
+578	'Turn off driver updates from Windows Update'
+581	'Turn off reserved storage (~7 GB)'
+584	'Turn off Game DVR / background recording'
+587	'Allow long file paths (260+ characters)'
+589	'Verbose status messages at startup / shutdown'
+591	'Turn off SmartScreen (not recommended)'
+592	'Turn off User Account Control (UAC) (not recommended)'
+594	'Turn off "tailored experiences" based on diagnostic data'
+600	'Turn off feedback requests'
+604	'Turn off typing and inking data collection'
+610	'Turn off application compatibility telemetry and inventory'
+615	'Turn off the Customer Experience Improvement Program (CEIP)'
+618	'Turn off Windows Error Reporting by policy'
+622	'Turn off location services by policy'
+626	'Turn off the advertising ID by policy'
+629	'Defender: don''t send sample files to Microsoft'
+633	'Windows Update: notify before download (no automatic download)'
+635	'Turn off Windows Update automatic updates (not recommended)'
+637	'Delivery Optimization: turn off peer-to-peer sharing with other PCs'
+639	'Turn off automatic Store app updates'
+641	'Turn off AutoPlay (AutoRun) on all drives'
+645	'Turn off Remote Assistance'
+648	'Allow PowerShell scripts (RemoteSigned)'
+654	'Turn off the first sign-in animation ("Hi", "Getting ready")'
+656	'Skip the lock screen (Enterprise / Education only)'
+658	'Edge: turn off startup boost and running in the background'
+659	'Windows 10: remove "Meet Now" from the taskbar'
+662	'Remove the Task View button from the taskbar'
+665	'Taskbar search: icon only instead of the search box'
+666	'Windows 11: show seconds in the clock'
+668	'Windows 11: add "End task" to the taskbar right-click menu'
+670	'Windows 11: compact view in File Explorer'
+671	'Don''t add the "- Shortcut" suffix when creating shortcuts'
+676	'Turn off the Sticky Keys prompt (Shift 5 times)'
+678	'Turn off mouse acceleration (enhance pointer precision)'
+679	'Show the full path in the File Explorer title bar'
+681	'Telemetry (DiagTrack, dmwappushservice)'
+682	'Downloaded Maps Manager'
+684	'Retail Demo'
+686	'Remote Registry'
+688	'Windows Media Player Network Sharing'
+689	'Windows Error Reporting'
+690	'Location service'
+691	'Xbox services'
+696	'Windows Search indexing'
+697	'Print Spooler (if no printer)'
+698	'Phone service'
+699	'Mobile Hotspot'
+709	"$($o.FeatOn.Count) features on"
+710	"$($o.FeatOff.Count) features off"
+711	"$($o.Caps.Count) components"
+712	"$($o.Tweaks.Count) tweaks"
+714	"$ns services"
+715	'no WinRE'
+716	'cleanup'
+717	'no changes'
+718	"$($p.Copy.Count) files/folders"
+719	'default apps'
+720	'Start layout'
+721	'OEM info'
+722	'wallpaper'
+723	'lock screen'
+724	"$($p.Services.Count) service startup types"
+725	'none'
+733	'All'
+774	"$($script:ServiceItems.Count) services · $nChanged changes"
+775	"Default (first in menu): $(Get-LangName $b.Lang) · base ISO: $($b.Family) $($b.Arch)"
+776	'Add an ISO first.'
+777	"$($script:IsoSources.Count) ISO · $($script:Editions.Count) editions found · $($sel.Count) selected"
+779	"Free space on drive $root : $(Format-Size $d.AvailableFreeSpace)"
+780	"  ·  File system $($d.DriveFormat): images will be mounted in $env:SystemDrive\AIO_Mount"
+781	'Enter a valid folder path.'
+782	'✓ oscdimg.exe found.'
+783	'● oscdimg ready'
+784	'oscdimg.exe not found. Install Windows ADK (Deployment Tools) or put oscdimg.exe in the tools folder next to the program.'
+785	'● no oscdimg (ADK required)'
+816	'Waiting'
+817	"Step $($msg.No) / $($msg.Total)  ·  $($msg.Text)"
+818	'Current operation: {0:N1}%'
+820	"Interface error: $($_.Exception.Message) (line $($_.InvocationInfo.ScriptLineNumber))"
+821	"An unexpected error occurred:`n`n$($_.Exception.Message)"
+823	'Elapsed '
+825	'Another operation is running, please wait.'
+827	"Scanning: $($new.Count) ISO…"
+828	"Scan error: $err"
+829	"$($off.Count) editions were left unticked because they are not $($base.Arch) (base ISO $($base.Arch))."
+830	"Editions could not be read from these ISOs (details in Build → Log):`n`n"
+831	"Source ISOs"
+833	'Edition Settings'
+834	'Per-edition profile, upgrade and product key'
+835	'Drivers'
+836	'install.wim and boot.wim integration'
+837	'Languages'
+838	'Setup languages and language packs'
+839	'Updates'
+840	'Cumulative update and package integration'
+841	'Components'
+842	'Apps, Windows features, image cleanup'
+843	'Tweaks'
+844	'Registry settings, group policies and services'
+845	'Personalization'
+846	'Files, .reg, default apps, Start layout, OEM, wallpaper'
+847	'Unattended Setup'
+848	'Answer file and post-setup commands'
+849	'Setup environment, output and options'
+850	'Downloads'
+851	'Official disk images, tools and drivers'
+852	'Build'
+853	'Summary, progress and log'
+858	'STEP {0:D2} / {1:D2}'
+860	'Can''t restart while an operation is running. The setting is applied on the next start.'
+862	"Couldn't restart. The setting is applied on the next start."
+865	'Select Windows ISO files'
+866	'First select a row belonging to the ISO you want to remove.'
+867	'Select a driver folder (containing .inf files)'
+868	'Language / feature pack (*.cab)|*.cab'
+869	'Select language packs'
+870	'Windows update (*.msu;*.cab)|*.msu;*.cab'
+871	'Program or script (*.exe;*.msi;*.cmd;*.bat;*.ps1;*.reg)|*.exe;*.msi;*.cmd;*.bat;*.ps1;*.reg'
+872	'App associations (*.xml)|*.xml'
+876	'Image (*.jpg;*.jpeg;*.png;*.bmp)|*.jpg;*.jpeg;*.png;*.bmp'
+877	'Image (*.jpg;*.jpeg;*.png)|*.jpg;*.jpeg;*.png'
+879	'Select the language features (FOD) folder'
+881	'All files (*.*)|*.*'
+882	'Select the folder to copy into the image'
+883	'Registry file (*.reg)|*.reg'
+890	"DISM exit code $($p.ExitCode) (administrator rights required)"
+891	"This computer's default apps were exported:`n$f"
+892	"Couldn't export: $($_.Exception.Message)"
+893	"Start layout exported:`n$f"
+894	'Give the profile a name (it can''t start with a parenthesis).'
+895	"Profile '$n' saved. You can assign it to editions in the Edition Settings list."
+896	'Select a saved profile from the list.'
+897	"Profile '$n' was loaded into the Components and Tweaks pages."
+898	'Boot'
+899	'System'
+900	'Automatic'
+901	'Manual'
+902	'Disabled'
+903	'Automatic (delayed)'
+904	"Service list: $($script:ServiceItems.Count) services ($source)"
+905	"Couldn't read the service list:`n`n$err"
+906	'this computer'
+907	'Select an edition on the Source ISOs page first.'
+908	'Administrator rights are required to mount the image.'
+909	"Services will be read from this edition:`n$($e.DisplayName) ($($e.Family) $($e.Arch))`n`nThe image is mounted read-only; this can take a few minutes. Continue?"
+913	'Exporting this computer''s third-party drivers'
+914	"Couldn't export drivers:`n`n$err"
+915	'No third-party drivers to export were found on this computer.'
+916	'Drivers added'
+917	"$($r.Count) drivers added to the list (target: $($it.Target) $($it.ArchTarget))."
+920	'Press “Get list” to see the options.'
+921	'This language / architecture / type combination is not in the catalog.'
+922	"Build {0} · download {1:N2} GB · resulting ISO about {2:N1} GB · {3}"
+923	'Enterprise / Education business editions (require a volume license key)'
+924	'Home, Pro, Education and other consumer editions'
+925	'Getting catalog…'
+926	"Couldn't get catalog: $err"
+927	"ISO catalog: $($script:IsoCat.Count) options"
+931	'Select the folder to save the ISO file in'
+932	'Cancel the ISO download / creation? The downloaded part is kept and resumes later.'
+933	'This selection is not in the catalog.'
+934	'Administrator rights (DISM) are required to create the ISO.'
+935	'oscdimg.exe not found (Settings → Tools).'
+936	'Select the folder to save the ISO in.'
+937	"{0} · {1} · {2}`nBuild {3}`n`nTo download: {4:N2} GB (Microsoft server, SHA-1 verified)`nISO: {5}`nTemporary space: ~{6:N0} GB ({8:N0} GB free on {7})`n`nIf the download is interrupted it resumes where it left off. Start?"
+938	'Consumer'
+940	"Downloading Windows ISO: $($e.FileName)"
+942	"Failed: $err"
+943	"Couldn't create the ISO:`n`n$err"
+944	"Ready: $iso"
+945	"The ISO is ready and was added to the Source ISOs list:`n`n$iso"
+950	'Querying Microsoft Update Catalog…'
+951	'No editions are selected on the Source ISOs page. Add ISOs and tick editions; the list loads automatically when you open this page.'
+952	'Couldn''t get the list (check your internet connection). Try again with “List updates”.'
+953	"No updates found in the catalog for the selected editions: $(($groups | ForEach-Object { $_.Label }) -join ', '). Supported: Windows 10 22H2 (19041–19045), Windows 11 22H2 / 23H2 / 24H2 / 25H2 / 26H1 / 26H2, Windows 7 SP1, Windows 8.1."
+954	"Selected editions: $(($groups | ForEach-Object { $_.Label }) -join ', '). Press the 'List updates' button."
+955	"{0} updates listed · {1} selected · ~{2:N1} GB to download in total (cached files aren't downloaded again){3}"
+956	'  ·  Your edition selection changed, refresh the list.'
+957	'Select at least one edition on the Source ISOs page first.'
+959	"Querying catalog: $(($groups | ForEach-Object { $_.Label }) -join ', ')…"
+960	"Couldn't get the list: $err"
+962	"Update list: $($script:CatUpd.Count) candidates"
+963	'No matching updates found in the catalog; details in the log on the Build page.'
+969	'Getting build list…'
+970	'Getting languages and editions…'
+971	"UUP dump: $($script:UupBuilds.Count) Windows 11 builds"
+974	'Press “Get build list” to see the builds. The ISO is written to the save folder above.'
+975	"{0} · build {1} · {2} · {3} editions{4}. Download about 5–9 GB; ~25 GB free space needed for conversion. Additional editions can only be derived while Pro is selected."
+976	" + $($c.Virtual.Count) additional editions"
+977	'Cancel the UUP download / conversion? Downloaded files are kept and it resumes later.'
+978	'Select a build and language.'
+979	'Select at least one edition.'
+980	'Administrator rights are required to create the ISO.'
+981	'Select the folder to save the ISO in (card above).'
+983	"Windows 11 {0} · build {1} · {2} · {3}`nEditions: {4}{5}`n`n• Windows files (~5–9 GB) are downloaded from Microsoft's Windows Update servers and SHA-1 verified.`n• To merge them into an ISO, UUP dump's converter (convert-UUP.cmd · wimlib · 7-Zip; open source, third party) is downloaded from uupdump.net, verified with SHA-256 and run as administrator.`n`nWork folder: {6} ({7:N0} GB free, ~25 GB needed)`nISO: {8}`n`nStart?"
+984	"UUP dump: downloading Windows 11 $($c.Build.Build) $($c.Build.Arch) $($c.Lang)"
+985	"Couldn't create the ISO from UUP:`n`n$err"
+997	'This file is not a Windows AIO Builder preset.'
+998	'AIO Builder preset (*.json)|*.json'
+999	'AIO_preset.json'
+1000	"Preset saved:`n$($dlg.FileName)"
+1001	"Couldn't save: $($_.Exception.Message)"
+1002	'Preset loaded.'
+1003	"`n`nFiles/folders not found were skipped:`n"
+1004	"Couldn't load: $($_.Exception.Message)"
+1005	'First select an ISO from the drop-down list. (You can add the ISO on the Source ISOs page.)'
+1006	'This ISO is already the base ISO; its language is in the menu by default.'
+1007	'This ISO''s language couldn''t be detected.'
+1008	"The $(Get-LangName $src.Lang) language is already in the menu."
+1011	'ISO file (*.iso)|*.iso'
+1012	'Select the work folder (a disk with plenty of free space)'
+1015	"The Windows ADK installer will be downloaded from Microsoft (go.microsoft.com, ~2 MB) and only the 'Deployment Tools' component will be installed silently (downloads about 100 MB from the internet).`n`nContinue?"
+1016	'Downloading and installing Windows ADK… (progress: Build → Log)'
+1017	'Starting automatic Windows ADK installation'
+1018	'ADK installation failed'
+1019	"Windows ADK could not be installed:`n`n$err"
+1020	'Windows ADK installed'
+1021	'Windows ADK (Deployment Tools) installed, oscdimg ready.'
+1022	'Text file (*.txt)|*.txt'
+1031	'WIM (maximum)'
+1032	"Folder: $(Join-Path $ui.TxtWorkDir.Text 'media')"
+1033	"Selected images: $($sel.Count)   $(if ($groups) { "($groups)" })"
+1034	"Base ISO:        $(if ($base) { $base.Label } else { '—' })"
+1035	"Setup language:  $(if ($base) { Get-LangName $base.Lang } else { '—' })$(($script:SetupLangs | ForEach-Object { ', ' + (Get-LangName $_.Lang) }) -join '')$(if ($script:SetupLangs.Count) { '   (boot menu)' })"
+1036	"Drivers:         $($script:Drivers.Count) folders   ·   Language packs: $($script:Langs.Count)$(if (Test-Opt 'ChkUupLang') { ' + to download: ' + ((Get-UupLangList) -join ', ') })"
+1037	"Automatic:       $(if (@(Get-AutoPackKeys).Count) { ((Get-AutoPackKeys) -replace 'IntelVMD','Intel VMD' -replace 'IntelRST','Intel RST' -replace 'AMDRAID','AMD RAID' -replace 'Win7NVMe','Win7 NVMe' -replace 'Win7IntelUSB3','Win7 Intel USB3' -replace 'Win7Fresco','Win7 Fresco USB3') -join ', ' } else { 'none' })$(if (Test-Opt 'ChkAutoCU') { ' + latest cumulative update' })"
+1038	"Updates:         $($script:Updates.Count) files$(if (@($script:CatUpd | Where-Object Selected).Count) { ' + from list ' + @($script:CatUpd | Where-Object Selected).Count })$(if (Test-Opt 'ChkAutoNetCU') { ' + .NET' })$(if (Test-Opt 'ChkAutoLegacy') { ' + Win7/8.1 final updates' })$(if (Test-Opt 'ChkAutoDefender') { ' + Defender' })   ·   After setup: $($script:PostItems.Count) files"
+1039	"Components:      $(Get-ImageSummary)$(if (@($sel | Where-Object { $_.Profile -ne $ProfCurrent }).Count) { '   · profiles: ' + (@($sel | Group-Object Profile | ForEach-Object { "$($_.Name) ×$($_.Count)" }) -join ', ') })"
+1040	"Edition:         $(@($sel | Where-Object TargetEdition).Count) upgrades · $(@($sel | Where-Object ProductKey).Count) product keys"
+1041	"Personal:        $(Get-PersonalSummary)"
+1042	"Unattended:      $(if (Test-Opt 'ChkUnattend') { 'on' + $(if ($ui.TxtUaUser.Text.Trim()) { ' · user: ' + $ui.TxtUaUser.Text.Trim() } else { '' }) + $(if ($script:Users.Count) { " · +$($script:Users.Count) users" }) + $(if ($ui.CmbJoin.SelectedIndex -gt 0) { ' · ' + $ui.CmbJoin.Text + ': ' + $ui.TxtJoinName.Text.Trim() }) } else { 'off' })$(if ($ui.TxtWifiSsid.Text.Trim()) { ' · Wi-Fi: ' + $ui.TxtWifiSsid.Text.Trim() })"
+1043	"Compression:     $comp"
+1044	"Output:          $out"
+1045	'No editions selected. Add ISOs and select editions on the Source ISOs page.'
+1046	'Select the base ISO on the Settings page.'
+1047	"Selected images must have the same architecture as the base ISO ($($base.Arch)). Incompatible:`n`n"
+1049	'The Windows 7/8 setup program can''t read install.esd. Choose WIM or use Windows 8.1/10/11 as the base ISO.'
+1050	"Setup language ISOs must have the same architecture as the base ISO ($($base.Arch)): "
+1051	'Setup language menu names can''t be empty or contain quotes (").'
+1052	"These setup languages are not in any selected image or language pack:`n$($missing -join ', ')`n`n"
+1053	"With these languages setup runs in that language, but the installed Windows starts in the image's own language (region and keyboard are still set). Continue?"
+1054	'Cancelled.'
+1055	'The user name must be at most 20 characters and can''t contain " / \ [ ] : ; | = , + * ? < > @.'
+1056	'The computer name must be 1–15 characters, letters/digits/hyphens only (not digits only).'
+1057	'A user name is required for automatic sign-in.'
+1058	"Invalid additional user name: $n (at most 20 characters, no special characters)"
+1059	'The same user name is used more than once.'
+1060	'For additional users, enable Unattended Setup → "Create unattended answer file".'
+1061	'Enter the workgroup / domain name.'
+1062	'The workgroup name must be at most 15 characters, without spaces or special characters.'
+1063	'An authorized user name and password are required to join a domain.'
+1064	'The Wi-Fi network name (SSID) can be at most 32 bytes.'
+1065	'The Wi-Fi password must be 8–63 characters.'
+1066	"Invalid product key format ($($e.DisplayName)). Example: XXXXX-XXXXX-XXXXX-XXXXX-XXXXX"
+1067	"The copy target must start with C:\ and be a valid path: $d"
+1068	"Source to copy not found: $($c.Path)"
+1069	".reg file not found: $($r.Path)"
+1070	"File not found: $v"
+1071	'Enter the language codes to download (e.g. tr-tr, de-de).'
+1072	"Invalid language code: $($badL -join ', ') (example: en-us)"
+1073	'Language pack download only works for Windows 10 / 11 editions; no Windows 10/11 edition is selected.'
+1074	'For language features, first add a language pack or enable "Set as default language and region" (this determines which languages are added).'
+1075	'An image has an empty name; give every edition a name.'
+1076	'Specify the work folder.'
+1077	'Specify a valid output ISO path.'
+1078	"oscdimg.exe, needed to create the ISO, was not found.`n`nDownload and install Windows ADK automatically?"
+1079	'Windows ADK is being installed. When it finishes, press “Build AIO” again.'
+1080	"oscdimg.exe is missing. Point to it in Settings → Tools or enable the 'only prepare the folder' option."
+1081	'Invalid default language code (example: en-US).'
+1082	'The work folder can''t be the root of a drive (use e.g. C:\AIO_Work).'
+1083	'Another operation is running.'
+1085	"The previous 'media' folder in the work folder will be deleted:`n$workDir\media`n`nContinue?"
+1093	"Windows AIO Builder $AppVersion · $($jobArgs.Editions.Count) images · base: $($base.Label)"
+1094	'Starting…'
+1095	'Failed'
+1096	"The operation could not be completed:`n`n$err"
+1097	'Completed'
+1098	"The AIO was created successfully:`n`n$($script:LastOutput)"
+1099	'Cancel the running operation? Mounted images will be discarded.'
+1100	'Cancelling, cleaning up…'
+1101	'An operation is running. Cancel it on the Build page first and wait for the cleanup to finish.'
+1111	"image $($m.Path)"
+1119	"deleted $([IO.Path]::GetFileName($j))"
+1121	"deleted AIO_Mount\$j"
+1125	"UUP temp $($d.Name)\$t"
+1127	"Version $AppVersion"
+1128	'● Running as administrator'
+1129	'● Not admin (DISM unavailable)'
+1134	"Windows AIO Builder $AppVersion ready."
+1135	"Unexpected error: $($e.Exception.Message)"
+1162	'First sign-in (user)'
+1177	'End of setup (SYSTEM)'
+1403	'End of setup*'
+1185	'Operation cancelled by the user.'
+1353	'*cancelled*'
