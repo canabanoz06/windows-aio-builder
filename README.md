@@ -85,6 +85,7 @@ This is a brand-new project and **your feedback shapes what comes next**. 🙏
 
 - 🐞 Found a bug? → [Report it](https://github.com/canabanoz06/windows-aio-builder/issues/new?template=bug_report.yml) (the **Save log** button on the Build page helps a lot)
 - 💡 Have an idea? → [Suggest a feature](https://github.com/canabanoz06/windows-aio-builder/issues/new?template=feature_request.yml)
+- ✉️ Prefer email? → **[canabanoz@gmail.com](mailto:canabanoz@gmail.com)**
 - 🌐 Want the app in your language? Translations are a simple text table in `build/i18n` — PRs are very welcome!
 - ⭐ If it saved you time, **star the repo** — it really helps others find it.
 
@@ -152,6 +153,7 @@ Windows 7, 8, 8.1, 10 ve 11'i sürücüleri, güncellemeleri, dilleri, ince ayar
 Proje yepyeni ve **bundan sonrasını senin geri bildirimin belirleyecek**. 🙏
 - 🐞 Hata mı buldun? → [Bildir](https://github.com/canabanoz06/windows-aio-builder/issues/new?template=bug_report.yml) (Oluştur sayfasındaki **Günlüğü kaydet** çok yardımcı olur)
 - 💡 Fikrin mi var? → [Öner](https://github.com/canabanoz06/windows-aio-builder/issues/new?template=feature_request.yml)
+- ✉️ E-postayı mı tercih edersin? → **[canabanoz@gmail.com](mailto:canabanoz@gmail.com)**
 - 🌐 Programı kendi dilinde mi görmek istiyorsun? Çeviriler `build/i18n` içinde basit bir metin tablosu; katkılara açığız!
 - ⭐ İşine yaradıysa **yıldız ver**; başkalarının da bulmasını sağlar.
 - ☕ Destek olmak istersen: **[Bana bir kahve ısmarla](https://buymeacoffee.com/lancelotcan)**. Program ücretsiz ve hep ücretsiz kalacak.
@@ -164,6 +166,6 @@ Proje yepyeni ve **bundan sonrasını senin geri bildirimin belirleyecek**. 🙏
 
 <div align="center">
 
-Made with ❤️ by **Can Abanoz** · [MIT License](LICENSE) · [☕ Buy me a coffee](https://buymeacoffee.com/lancelotcan)
+Made with ❤️ by **Can Abanoz** · [✉️ canabanoz@gmail.com](mailto:canabanoz@gmail.com) · [MIT License](LICENSE) · [☕ Buy me a coffee](https://buymeacoffee.com/lancelotcan)
 
 </div>

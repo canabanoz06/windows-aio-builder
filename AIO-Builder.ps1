@@ -1485,11 +1485,13 @@ $xamlText = @'
                     <TextBlock Text="Hakkında" Style="{StaticResource CardTitle}"/>
                     <TextBlock x:Name="TxtAboutVer" FontFamily="Bahnschrift" FontSize="14" Margin="0,8,0,0"/>
                     <TextBlock Text="Geliştiren: Can Abanoz" FontSize="14" FontWeight="SemiBold" Margin="0,4,0,0"/>
-                    <TextBlock Style="{StaticResource Hint}" Margin="0,6,0,0" Text="Ücretsiz ve açık kaynak (MIT lisansı). Bir hata bulduysan, bir fikrin varsa ya da program işine yaradıysa GitHub'da yazman beni çok sevindirir."/>
+                    <TextBlock Text="✉  canabanoz@gmail.com" FontSize="13" Margin="0,4,0,0"/>
+                    <TextBlock Style="{StaticResource Hint}" Margin="0,6,0,0" Text="Ücretsiz ve açık kaynak (MIT lisansı). Bir hata bulduysan, bir fikrin varsa ya da program işine yaradıysa GitHub'da ya da e-postayla yazman beni çok sevindirir."/>
                   </StackPanel>
                   <StackPanel Grid.Column="1" VerticalAlignment="Top" Margin="16,0,0,0">
                     <Button Style="{StaticResource AccentButton}" Content="GitHub sayfası  ↗" Tag="https://github.com/canabanoz06/windows-aio-builder" Margin="0,0,0,8"/>
                     <Button Content="Geri bildirim / hata bildir  ↗" Tag="https://github.com/canabanoz06/windows-aio-builder/issues/new/choose" Margin="0,0,0,8"/>
+                    <Button Content="✉  E-posta gönder  ↗" Tag="mailto:canabanoz@gmail.com?subject=Windows%20AIO%20Builder" Margin="0,0,0,8"/>
                     <Button Content="☕  Bana bir kahve ısmarla  ↗" Tag="https://buymeacoffee.com/lancelotcan" Background="#FFDD00" BorderBrush="#FFDD00" Foreground="#1F1C16" FontWeight="SemiBold" Margin="0"/>
                   </StackPanel>
                 </Grid>
@@ -4389,7 +4391,7 @@ $window.Add_StateChanged({
 $window.AddHandler([System.Windows.Controls.Primitives.ButtonBase]::ClickEvent, [System.Windows.RoutedEventHandler]{
     param($s, $e)
     $src = $e.OriginalSource
-    if ($src -is [System.Windows.Controls.Button] -and ([string]$src.Tag) -like 'http*') {
+    if ($src -is [System.Windows.Controls.Button] -and (([string]$src.Tag) -like 'http*' -or ([string]$src.Tag) -like 'mailto:*')) {
         Start-Process ([string]$src.Tag)
     }
 })
@@ -6768,6 +6770,7 @@ Text="Etki alanı / çalışma grubu"	Text="Domain / workgroup"
 Text="Etki alanı kullanıcısı (katılma yetkili) · parola"	Text="Domain user (allowed to join) · password"
 Text="GeForce / Quadro grafik sürücüleri."	Text="GeForce / Quadro graphics drivers."
 Text="Geliştiren: Can Abanoz"	Text="Developed by Can Abanoz"
+Content="✉  E-posta gönder  ↗"	Content="✉  Send an email  ↗"
 Text="Genel indirme kapalı"	Text="Public download closed"
 Text="Gerekli"	Text="Required"
 Text="Günlük"	Text="Log"
@@ -6870,7 +6873,7 @@ Text="Ön ayarlar"	Text="Presets"
 Text="Öneri: Windows 10 ISO'su. Windows 10 kurulum programı 7, 8, 8.1, 10 ve 11 imajlarını kurabilir ve Windows 11 donanım kontrollerini uygulamaz. Tüm seçili imajlar temel ISO ile aynı mimaride (x64 veya x86) olmalıdır."	Text="Recommended: a Windows 10 ISO. The Windows 10 setup program can install Windows 7, 8, 8.1, 10 and 11 images and doesn't apply the Windows 11 hardware checks. All selected images must have the same architecture as the base ISO (x64 or x86)."
 Text="Özellik o sürümde yoksa atlanır."	Text="Skipped if the feature doesn't exist in that edition."
 Text="Özet"	Text="Summary"
-Text="Ücretsiz ve açık kaynak (MIT lisansı). Bir hata bulduysan, bir fikrin varsa ya da program işine yaradıysa GitHub'da yazman beni çok sevindirir."	Text="Free and open source (MIT license). Found a bug, have an idea, or did the program help you? I'd love to hear from you on GitHub."
+Text="Ücretsiz ve açık kaynak (MIT lisansı). Bir hata bulduysan, bir fikrin varsa ya da program işine yaradıysa GitHub'da ya da e-postayla yazman beni çok sevindirir."	Text="Free and open source (MIT license). Found a bug, have an idea, or did the program help you? I'd love to hear from you on GitHub or by email."
 Text="Üretici"	Text="Manufacturer"
 Text="Ürün anahtarı (isteğe bağlı; girilirse sürümü belirler)"	Text="Product key (optional; determines the edition if entered)"
 Text="İmaj temizliği ve boyut"	Text="Image cleanup and size"
